@@ -1,0 +1,11 @@
+Excel-Functions-Sales-Analysis/
+│
+├── README.md
+├── dataset/
+│   └── sales_data.xlsx
+│
+├── screenshots/
+│   └── sales_analysis.png
+│
+└── report/
+    └── analysis_summary.md
